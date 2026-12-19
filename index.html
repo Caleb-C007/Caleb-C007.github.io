@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Student developer portfolio">
-    <title>Student Name | Developer Portfolio</title>
+    <title>Caleb Clemens | Developer Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header class="site-header">
         <div class="container nav-wrapper">
-            <a class="site-title" href="#home">Student Name</a>
+            <a class="site-title" href="#home">Caleb Clemens</a>
             <nav aria-label="Main navigation">
                 <ul class="nav-list">
                     <li><a href="#home">Home</a></li>
@@ -27,9 +27,9 @@
             <div class="container hero-content">
                 <div>
                     <p class="eyebrow">Student Developer Portfolio</p>
-                    <h1>Hello, I’m <span>Student Name</span>.</h1>
+                    <h1>Hello, I’m <span>Caleb Clemens</span>.</h1>
                     <p class="hero-text">
-                        Replace this paragraph with a short professional introduction. Explain what kind of developer you are becoming, what you enjoy building, and what you hope to do next.
+                        Hi, I'm an aspiring indie game developer with a passion for world-building and sci-fi. I love bringing futuristic concepts and mechanics to life through code, and my ultimate goal is to build and ship my own original sci-fi title on Steam. Always learning, prototyping, and excited to connect with fellow devs and gamers!
                     </p>
                     <div class="button-row">
                         <a class="button primary" href="#projects">View My Projects</a>
@@ -46,7 +46,7 @@
                 <p class="section-label">About Me</p>
                 <h2>Who I Am as a Developer</h2>
                 <p>
-                    Replace this paragraph with your developer story. You might discuss what led you to programming, the types of problems you enjoy solving, and how your skills have grown during the program.
+                    got into programming because I wanted to build the kinds of sci-fi worlds and interactive systems I've always loved exploring—turning ideas into something people can actually play. Lately, I've been most drawn to gameplay and systems problems, like combat loops, state management, and clean code architecture that keeps a project manageable as it grows. Going through this program has pushed my skills way past rough scripts: I'm much more comfortable structuring projects properly, debugging tricky edge cases, and building toward my goal of shipping an original sci-fi game on Steam.
                 </p>
 
                 <div class="skills-grid">
@@ -78,84 +78,88 @@
 
                 <div class="project-grid">
                     <article class="project-card">
-                        <img src="images/project-placeholder.svg" alt="Placeholder screenshot for Project One">
+                        <img src="screenshots/<img src="2026-12-18 235809.png" />"Console RPG gameplay showing the main menu and Blacksmith shop inventory">
+
                         <div class="project-content">
                             <p class="project-type">C++ Console Application</p>
                             <h3>Project One Title</h3>
                             <p>
-                                Write a brief overview of the project. Explain the purpose of the program and what the user can do with it.
+                                This project is a text-based C++ RPG built to showcase object-oriented programming, clean class architecture, and interactive gameplay systems. The purpose of the program is to create a complete, playable game loop where players manage resources, upgrade equipment, and battle distinct enemy types with unique mechanics. Players can explore a blacksmith shop to buy and sell items, manage their inventory and gold, heal up, and enter turn-based combat against enemies like Dragons and Goblins—each featuring their own stats, behaviors, and special attacks.
                             </p>
 
                             <h4>Key Features</h4>
                             <ul>
-                                <li>Describe one major feature.</li>
-                                <li>Describe another major feature.</li>
-                                <li>Describe your input validation or menu system.</li>
+                                <li>Turn-Based Combat System: Players engage in battles against distinct enemies—including Goblins and Dragons—each equipped with unique stats and special attacks.</li>
+                                <li>Interactive Blacksmith & Inventory Economy: Players can visit the Blacksmith shop to browse available stock, buy weapons and healing items. </li>
+                                <li>Input Validation & Menu Navigation: The game uses a structured, enum-driven menu system (MenuChoice) paired with strict input validation.</li>
                             </ul>
 
-                            <h4>What I Learned</h4>
+                            <h4>Initially, the majority of the gameplay loop, shop interactions, and combat logic were concentrated inside Main.cpp, which made the code difficult to read, debug, and expand. </h4>
                             <p>
-                                Explain one challenge you faced, how you solved it, and what you learned from the process.
+                                I refactored the codebase using object-oriented principles by separating class declarations and implementations into dedicated .h and .cpp files (Player, Shop, Inventory, and Game), leaving Main.cpp clean and minimal
                             </p>
 
                             <div class="project-links">
-                                <a class="text-link" href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener">View Repository</a>
-                                <a class="text-link" href="https://example.com" target="_blank" rel="noopener">Watch Demo</a>
+                                <a class="text-link" href="https://github.com/Caleb-C007/Caleb-C007.github.io.git" target="_blank" rel="noopener">View Repository</a>
+                                <a class="text-link" href="https://caleb-c007.github.io/" target="_blank" rel="noopener">Watch Demo</a>
                             </div>
                         </div>
                     </article>
+                    <!--             <article class="project-card">
+                    <img src="images/project-placeholder.svg" alt="Placeholder screenshot for Project Two">
+                    <div class="project-content">
+                        <p class="project-type">Additional Project</p>
+                        <h3>Project Two Title</h3>
+                        <p>
+                            Duplicate this card when you are ready to add more work. Replace all placeholder text, links, and images before submitting.
+                        </p>
 
-                    <article class="project-card">
-                        <img src="images/project-placeholder.svg" alt="Placeholder screenshot for Project Two">
-                        <div class="project-content">
-                            <p class="project-type">Additional Project</p>
-                            <h3>Project Two Title</h3>
-                            <p>
-                                Duplicate this card when you are ready to add more work. Replace all placeholder text, links, and images before submitting.
-                            </p>
+                        <h4>Key Features</h4>
+                        <ul>
+                            <li>Describe one major feature.</li>
+                            <li>Describe another major feature.</li>
+                            <li>Describe a technical improvement.</li>
+                        </ul>
 
-                            <h4>Key Features</h4>
-                            <ul>
-                                <li>Describe one major feature.</li>
-                                <li>Describe another major feature.</li>
-                                <li>Describe a technical improvement.</li>
-                            </ul>
+                        <h4>What I Learned</h4>
+                        <p>
+                            Explain how this project demonstrates your growth as a developer.
+                        </p>
 
-                            <h4>What I Learned</h4>
-                            <p>
-                                Explain how this project demonstrates your growth as a developer.
-                            </p>
-
-                            <div class="project-links">
-                                <a class="text-link" href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener">View Repository</a>
-                                <a class="text-link" href="https://example.com" target="_blank" rel="noopener">Watch Demo</a>
-                            </div>
+                        <div class="project-links">
+                            <a class="text-link" href="https://github.com/Caleb-C007/Caleb-C007.github.io.git" target="_blank" rel="noopener">View Repository</a>
+                            <a class="text-link" href="https://caleb-c007.github.io/" target="_blank" rel="noopener">Watch Demo</a>
                         </div>
-                    </article>
-                </div>
+                    </div>
+                </article>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="contact" class="section">
-            <div class="container narrow contact-section">
-                <p class="section-label">Contact</p>
-                <h2>Let’s Connect</h2>
-                <p>
-                    Replace the links below with your professional profiles. Do not publish your home address, student ID, personal phone number, or other private information.
-                </p>
+    <section id="contact" class="section">
+        <div class="container narrow contact-section">
+            <p class="section-label">Contact</p>
+            <h2>Let’s Connect</h2>
+            <p>
+                Replace the links below with your professional profiles. Do not publish your home address, student ID, personal phone number, or other private information.
+            </p> -->
 
-                <div class="contact-links">
-                    <a class="button primary" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a>
-                    <a class="button secondary" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn</a>
-                    <a class="button secondary" href="mailto:student@example.com">Professional Email</a>
-                </div>
+                    
+
+                    <div class="contact-links">
+                        <a class="button primary" href="https://github.com/Caleb-C007" target="_blank" rel="noopener">GitHub</a>
+                        <!--    <a class="button secondary" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="button secondary" href="mailto:student@example.com">Professional Email</a>
+    </div> -->
+                        
+                    </div>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 Student Name. Built with HTML, CSS, GitHub, and GitHub Pages.</p>
+            <p>&copy; 2026 Caleb Clemens. Built with HTML, CSS, GitHub, and GitHub Pages.</p>
         </div>
     </footer>
 </body>
